@@ -1,49 +1,48 @@
 # Juan Jesús Tlapalamatl
 
-**Comunicador que entiende tecnología · Communicator who understands technology**
+**Estratega de contenido que entiende tecnología · Content Strategist with tech literacy**
 
 ---
 
-Communications professional with 4+ years of experience in instructional design and digital learning program coordination. I build bridges between technology and non-technical audiences — I understand how code works and know how to explain it so anyone can learn it.
+Content strategist with a background in semiotics and 5+ years of experience designing learning experiences and multimedia production in the EdTech sector. I co-design technology programs, lead video production at scale, and translate complex technical concepts for non-technical audiences.
 
-Co-designed 7 technology programs (JavaScript, React, Node.js, Angular, n8n) for 800+ students across bootcamps and full programs. Currently transitioning into fullstack web development with the conviction that the best digital products are built by people who understand both users and tools.
+My technological fluency — developed through teaching and direct collaboration with software developers — is a strategic differentiator, not my trade. I understand how code works; my work is turning that knowledge into content that transforms audiences.
 
 ---
 
 ### Currently
 
-- Coordinating technology programs and leading digital classrooms at **Inadaptados**
-- Completing fullstack final project (MEAN Stack)
-- Learning Figma · Google UX/UI Design certification upcoming
+- General Manager of Learning at **Inadaptados**: co-designed 10 technology programs and lead video production (~20 videos/month)
+- Producing educational content and managing digital classrooms
+- Building content of my own
 
 ---
 
-### Tech Stack
+### Tools & Stack
 
-**Web**
+**Content Production**
 
-![HTML5](https://img.shields.io/badge/HTML5-1a2744?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1a2744?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a2744?style=flat-square&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-1a2744?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-1a2744?style=flat-square&logo=express&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-1a2744?style=flat-square&logo=angular&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-1a2744?style=flat-square&logo=mongodb&logoColor=white)
-![React](https://img.shields.io/badge/React-1a2744?style=flat-square&logo=react&logoColor=white)
+![Final Cut Pro](https://img.shields.io/badge/Final%20Cut%20Pro-1a2744?style=flat-square&logo=apple&logoColor=white)
+![Adobe Premiere](https://img.shields.io/badge/Adobe%20Premiere-1a2744?style=flat-square&logo=adobepremierepro&logoColor=white)
+![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-1a2744?style=flat-square&logo=adobeaudition&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-1a2744?style=flat-square&logo=capcut&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-1a2744?style=flat-square&logo=adobeillustrator&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-1a2744?style=flat-square&logo=canva&logoColor=white)
 
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-1a2744?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-1a2744?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1a2744?style=flat-square&logo=figma&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-1a2744?style=flat-square&logo=n8n&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-1a2744?style=flat-square&logo=notion&logoColor=white)
-
-**Generative AI**
+**AI**
 
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-1a2744?style=flat-square&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-1a2744?style=flat-square&logo=anthropic&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-1a2744?style=flat-square&logo=google&logoColor=white)
+
+**Productivity**
+
+![Google Suite](https://img.shields.io/badge/Google%20Suite-1a2744?style=flat-square&logo=google&logoColor=white)
+
+**Web literacy**
+
+![HTML5](https://img.shields.io/badge/HTML5-1a2744?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1a2744?style=flat-square&logo=css3&logoColor=white)
 
 ---
 
